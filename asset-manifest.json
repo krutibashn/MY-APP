@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/MY-APP/static/css/main.abfe1322.css",
+    "main.js": "/MY-APP/static/js/main.080130e8.js",
+    "static/js/453.fd2f0c4a.chunk.js": "/MY-APP/static/js/453.fd2f0c4a.chunk.js",
+    "static/media/logo.svg": "/MY-APP/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
+    "index.html": "/MY-APP/index.html",
+    "main.abfe1322.css.map": "/MY-APP/static/css/main.abfe1322.css.map",
+    "main.080130e8.js.map": "/MY-APP/static/js/main.080130e8.js.map",
+    "453.fd2f0c4a.chunk.js.map": "/MY-APP/static/js/453.fd2f0c4a.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.abfe1322.css",
+    "static/js/main.080130e8.js"
+  ]
+}
